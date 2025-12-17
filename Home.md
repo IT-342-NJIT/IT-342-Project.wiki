@@ -1,6 +1,7 @@
 Welcome to the IT-342-Project wiki!
 
 Authentication and Security Files
+
 .index.html
 - The login point
 - Entry point to the application
