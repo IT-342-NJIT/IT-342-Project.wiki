@@ -32,6 +32,8 @@ Authentication and Security Files
 - Protects pages from unathorized users
 
 Main Application
+
+
 .home.html
 - The landing page after a successful login
 - Displays a welcome message with the user's name 
