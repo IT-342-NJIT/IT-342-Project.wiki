@@ -1,4 +1,4 @@
-Authentication & User Management
+## Authentication & User Management
 
 .registerUser.py 
 - The backend for signup.html
