@@ -12,6 +12,7 @@ OR
 Whenever a user visits or interacts with a page, our frontend JavaScript sends a log message to AWS API Gateway. That triggers a Lambda function, which records the log into DynamoDB and also prints it to CloudWatch so we can monitor activity in real time. AI was used to create the code. 
 
 More Logic
+
 They are started at the login page (index.html) where they can chose to sign up if they don't have an account. 
 
 If they chose to sign up they are sent to the sign up page (signup.html). Here they can register using an email and phone number to make their account. The account details that they register are sent to Cognito and DynamaDB. 
@@ -22,3 +23,4 @@ After they register they are redirected to the verification page (verify.html) w
 
 They are once again redirected to login page (index.html) after they login they are prompted for their MFA code from the authenticator app (verify-mfa.html). 
 
+After a successful login they are directed to the home page (home.html) where they can search for tires, go to the my vehicles tab or the tutorials tab. If they chose to input their car information or tire information, the information is logged and then sent to our api which retrieves the data and pricing. The information would show up on the home page. If they chose to go to the my vehicles tab (my-vehicles.html) they can view the car that they might have saved on the home page. If they chose the the tutorials page they can see
