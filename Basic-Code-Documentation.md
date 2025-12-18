@@ -21,6 +21,17 @@ Authentication and Security Files
 - Sends a 6 digit verification code to their email, Uses AWS cognito to confirm the users status
 - Has a resend code feature with a 60 second cooldown
 
+.setup-mfa.html 
+- Initiate the MFA setup process
+- Display a QR Code for the user to scan
+- Verify the first code to enable MFA
+
+.verify-mfa.html
+- The second step of the login process
+- Includes a script that automatically submits the form once 6 digits are typed
+- It retrieves the session string and username passed from the login page URL
+- It accepts a 6-digit code (TOTP) and uses the cognitoUser.sendMFACode() method to finalize authentication
+
 .forgot-password.html
 - Account Recovery
 - A multi-step process that helps the user recover their password 
@@ -42,6 +53,10 @@ Main Application
 - Displays tires that match the users search criteria
 - Makes a Grid of tire cards showing price, brand, and specs.
 - This is a protected page and it will not display unless the conditions of auth-check.js are met
+
+.my-vehicles.html
+- Users can view, reuse, or delete vehicles they have previously searched for
+- On load, it calls your backend API .get-vehicles.py using the user's Auth Token to securely retrieve their history
 
 .tutorials.html
 - Educational content 
