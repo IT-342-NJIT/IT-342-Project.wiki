@@ -36,19 +36,11 @@ Main Application
 
 .home.html
 - The landing page after a successful login
-- Displays a welcome message with the user's name 
-- Features a quick search for vehicle information year/make/model that redirects to search results
-- This is a protected page and it will not display unless the conditions of auth-check.js are met
-
-.tire-finder.html
+- Features a quick search for vehicle information year/make/model
 - Page specifically for finding tires
 - Two methods to search: Drop down of year, make, and model or Dropdown of width, aspect ratio, and rim size
-- This is a protected page and it will not display unless the conditions of auth-check.js are met
-
-.search-results.html
 - Displays tires that match the users search criteria
 - Makes a Grid of tire cards showing price, brand, and specs.
-- Has a filtering side bar, can filter by brand, price, and season.
 - This is a protected page and it will not display unless the conditions of auth-check.js are met
 
 .tutorials.html
