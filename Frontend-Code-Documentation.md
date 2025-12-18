@@ -1,6 +1,4 @@
-Welcome to the IT-342-Project wiki!
-
-Authentication and Security Files
+## Authentication and Security Files
 
 .index.html
 - The login point
@@ -42,8 +40,7 @@ Authentication and Security Files
 - Background script that confirms you have logged in
 - Protects pages from unathorized users
 
-Main Application
-
+## Main Application
 
 .home.html
 - The landing page after a successful login
