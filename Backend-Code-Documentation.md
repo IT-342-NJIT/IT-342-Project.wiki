@@ -19,13 +19,13 @@
 - Used during both setup and login
 - It uses verify_software_token to validate the code against the user's session
 
-Core Business Logic
+## Core Business Logic
 
 .TireSearchFunction.cjs
 - Finds tires for a specific vehicle
 - Queries the VehicleTireSizes DynamoDB table to find the correct tire size
 
-Vehicle Management
+## Vehicle Management
 
 .saveVehicle.py 
 - Saves a vehicle to the user's history
@@ -40,7 +40,7 @@ Vehicle Management
 - Deletes a saved vehicle
 - Accepts a vehicleId and permanently removes that item from the TireShop-Vehicles table
 
-Utility & Analytics
+## Utility & Analytics
 
 .LogActivityFunction.cjs
 - Tracks user behavior for analytics or debugging
